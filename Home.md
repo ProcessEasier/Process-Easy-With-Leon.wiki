@@ -1,0 +1,10 @@
+Welcome to the Process-Easy-With-Leon wiki!
+      🌟Entrepreneur✨Processing Strategist🌠 Brand Marketer 💫Successful Seller #processeasywithleon @processeasier
+     
+
+    With over 7 years experience in the financial services and business development industry   Leon is an results orientated, enthusiastic,  positive, and inquisitive- minded individual with high ambitions of success and accomplishments. Leon happens to be  equipped with a broad and extensive amount  business and professional expertise in credit card processing for all types and sizes.
+       Leon is considered to be one of the most ambitious and inquisitive men in his age group. Integrating his self into the competitive environment of the business world with a demanding desire to prove personal worth accompanied by the strategical methods he has used  to allow him to be more efficient and productive illustrate some of the characteristics in which help him exceed his expectations while still remaining humble. 
+     Leon exhibits integrity in cultivating and maintaining close knit relationships with ISO's, Merchants, Re-sellers, Aggregate-rs, Gateways, Third- party senders, and Software organizations.  Leon has had a mass amounts of success in producing results and adding revenue to to businesses. Ensuring that they all have the adequate equipment and account to pursue their objectives and receive the lowest possible rates and fees. Providing exceptional customers service rapidly and attentively. Leon's primary objective in using Google+ is connecting to business owners interested in reducing their credit card processing expenses. Do not hesitate to contact me with any questions related to the payment processing industry.  
+
+
+ #enthusiast #instagramaddict #instacool #instalike #history #processeasierwithleon #follow #f4f #follow4follow #lik4lik #awesome #instadaily #bestoftheday #igers #instgramers #photooftheday #photo #americanexpress #bankcard #credit #creditcard  #iib #emv #nfc #indiana #proudtobeindiana #indy #payment #verifone #visa #mastercard #discover #2k16 #thebankcardgroup
